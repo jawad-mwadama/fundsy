@@ -1,36 +1,22 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+## Fundsy 💸
+
+Fundsy is a modern, intuitive personal finance tracking application designed to help users take full control of their financial lives. Built with Next.js and Tailwind CSS, Fundsy provides a clean, responsive dashboard where users can effortlessly log transactions, monitor budgets, track savings goals, and visualize their net worth.
 
 First, run the development server:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## ✨ Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- 📊 Interactive Financial Dashboard: Get a bird's-eye view of your total balance, monthly income, expenses, and net cash flow.
+- 💳 Expense & Income Tracking: Easily add, edit, and categorize transactions (e.g., Groceries, Rent, Salary, Entertainment) with support for recurring payments.
+- 🎯 Budgeting & Limits: Set monthly spending limits per category and receive visual indicators when you are close to exceeding your budget.
+- 🚀 Savings Goals: Create custom financial goals (e.g., Emergency Fund, Vacation, New Car) and track your progress over time.
+- 📈 Analytics & Reports: Visualize spending habits with interactive charts (breakdown by category, monthly trends).
+- 📱 Fully Responsive: Manage your finances on the go with a mobile-first design.
+- 🌓 Dark / Light Mode: Seamlessly switch between themes, powered by Tailwind CSS.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [Next.js](https://nextjs.org/docs) - (App Router).
+- [Tailwind Css](https://tailwindcss.com/) - (Styling).
