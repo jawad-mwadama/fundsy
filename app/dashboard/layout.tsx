@@ -11,6 +11,8 @@ export default function DashboardLayout({
       <Sidebar />
 
       <div className="min-w-0 p-6">
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(#ffffff12_1px,transparent_2px)] bg-size-[24px_24px]" />
+
         <DashboardHeader />
 
         <main className="my-4">{children}</main>
