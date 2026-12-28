@@ -1,7 +1,20 @@
+import Sidebar from "@/app/components/dashboardUi/Sidebar";
+import DashboardHeader from "@/app/components/dashboardUi/DashboardHeader";
+
 export default function DashboardLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  return <div>{children}</div>;
+  return (
+    <div className="grid min-h-screen grid-cols-[200px_minmax(0,1fr)]">
+      <Sidebar />
+
+      <div className="min-w-0">
+        <DashboardHeader />
+
+        <main className="p-6">{children}</main>
+      </div>
+    </div>
+  );
 }
