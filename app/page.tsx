@@ -29,10 +29,11 @@ export default function Page() {
 
         {/* 5. High-contrast primary CTA */}
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
-          <Link href="/dashboard">
-            <button className="rounded-lg bg-white px-5 py-2.5 text-sm font-medium text-zinc-950 transition hover:bg-zinc-200">
-              Get Started
-            </button>
+          <Link
+            href="/dashboard"
+            className="rounded-lg bg-white px-5 py-2.5 text-sm font-medium text-zinc-950 transition hover:bg-zinc-200"
+          >
+            Get Started
           </Link>
         </div>
       </div>
