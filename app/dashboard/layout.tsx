@@ -10,10 +10,10 @@ export default function DashboardLayout({
     <div className="grid-cols-[10 add0px_minmax(0,1fr)] grid min-h-screen md:grid-cols-[200px_minmax(0,1fr)]">
       <Sidebar />
 
-      <div className="min-w-0">
+      <div className="min-w-0 p-6">
         <DashboardHeader />
 
-        <main className="p-6">{children}</main>
+        <main className="my-4">{children}</main>
       </div>
     </div>
   );

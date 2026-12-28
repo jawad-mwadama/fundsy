@@ -1,7 +1,9 @@
+import Card from "../ui/card";
+
 export default function DashboardPage() {
   return (
     <main>
-      <h2>I am fundsy</h2>
+      <Card />
     </main>
   );
 }
