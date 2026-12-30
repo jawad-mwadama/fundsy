@@ -1,5 +1,4 @@
 import Sidebar from "@/app/components/dashboardUi/Sidebar";
-import DashboardHeader from "@/app/components/dashboardUi/DashboardHeader";
 
 export default function DashboardLayout({
   children,
@@ -12,8 +11,6 @@ export default function DashboardLayout({
 
       <div className="min-w-0 p-6">
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(#ffffff12_1px,transparent_2px)] bg-size-[24px_24px]" />
-
-        <DashboardHeader />
 
         <main className="my-4">{children}</main>
       </div>
