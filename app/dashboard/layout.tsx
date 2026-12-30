@@ -7,7 +7,7 @@ export default function DashboardLayout({
   children: React.ReactNode;
 }) {
   return (
-    <div className="grid-cols-[10 add0px_minmax(0,1fr)] grid min-h-screen md:grid-cols-[200px_minmax(0,1fr)]">
+    <div className="grid min-h-screen grid-cols-1 md:grid-cols-[200px_minmax(0,1fr)]">
       <Sidebar />
 
       <div className="min-w-0 p-6">
