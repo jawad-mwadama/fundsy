@@ -17,7 +17,7 @@ export interface NavLink {
 }
 
 export const navLinks: NavLink[] = [
-  { id: 1, title: "Dashboard", path: "/", icon: LayoutDashboard },
+  { id: 1, title: "Dashboard", path: "/dashboard", icon: LayoutDashboard },
   { id: 2, title: "Analytics", path: "/dashboard/analytics", icon: BarChart3 },
   {
     id: 3,
