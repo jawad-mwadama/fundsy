@@ -21,8 +21,8 @@ export default function Sidebar() {
                 key={link.id}
                 className={`flex items-center gap-3 rounded-lg px-4 py-4 ${
                   isActive
-                    ? "bg-black text-white"
-                    : "text-white hover:bg-blue-600"
+                    ? "bg-blue-600 text-white"
+                    : "text-white hover:bg-blue-500/20"
                 }`}
               >
                 <Icon className="h-5 w-5" />
