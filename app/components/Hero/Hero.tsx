@@ -12,7 +12,7 @@ export default function Hero() {
       <div className="relative z-10 flex max-w-3xl flex-col items-center">
         {/* 2. Pill badge with thin border */}
         <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs font-medium text-zinc-300 backdrop-blur-md">
-          <span className="h-1.5 w-1.5 rounded-full bg-blue-400" />
+          <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-blue-400" />
           Welcome to Fundsy
         </div>
 
@@ -31,7 +31,7 @@ export default function Hero() {
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
           <Link
             href="/dashboard"
-            className="rounded-lg bg-white px-5 py-2.5 text-sm font-medium text-zinc-950 transition hover:bg-zinc-200"
+            className="cursor-pointer rounded-lg bg-white px-5 py-2.5 text-sm font-medium text-zinc-950 transition hover:bg-zinc-200"
           >
             Get Started
           </Link>
