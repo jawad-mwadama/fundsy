@@ -4,11 +4,13 @@ import Card from "../ui/card";
 export default function DashboardPage() {
   return (
     <main className="w-full">
-      <div className="flex-col items-center space-y-5 space-x-5 md:flex md:space-y-0">
+      <div className="flex-col items-center md:flex-row">
         <DashboardHeader />
-        <Card />
-        <Card />
-        <Card />
+        <div className="my-4 flex-col space-y-5 space-x-5 md:flex md:flex-row md:space-y-0">
+          <Card />
+          <Card />
+          <Card />
+        </div>
       </div>
     </main>
   );
