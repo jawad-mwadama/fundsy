@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { navLinks } from "../constants/NavLinks";
 import { usePathname } from "next/navigation";
-import { List, Biohazard } from "lucide-react";
+import { List, X } from "lucide-react";
 import Link from "next/link";
 import Logo from "../ui/logo";
 
@@ -27,7 +27,7 @@ export default function Sidebar() {
           aria-label={nav ? "Close navigation" : "Open navigation"}
         >
           {nav ? (
-            <Biohazard className="block md:hidden" />
+            <X className="block md:hidden" />
           ) : (
             <List className="block md:hidden" />
           )}
