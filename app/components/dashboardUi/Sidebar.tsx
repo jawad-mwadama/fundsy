@@ -8,9 +8,9 @@ import { usePathname } from "next/navigation";
 export default function Sidebar() {
   const pathname = usePathname();
   return (
-    <aside className="z-10 border-r border-zinc-700/40 bg-[rgb(17,17,19)] p-6">
+    <aside className="z-10 border-r border-zinc-700/40 bg-[rgb(17,17,19)] p-4 md:p-6">
       <Logo />
-      <nav className="flex flex-col gap-2">
+      <nav className="hidden gap-2 md:flex md:flex-col">
         <ul>
           {navLinks.map((link) => {
             const Icon = link.icon;
