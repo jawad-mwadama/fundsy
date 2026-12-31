@@ -40,18 +40,19 @@ export default function Sidebar() {
             const Icon = link.icon;
             const isActive = pathname === link.path;
             return (
-              <Link
-                href={link.path}
-                key={link.id}
-                className={`flex items-center gap-3 rounded-lg px-4 py-4 ${
-                  isActive
-                    ? "bg-blue-600 text-white"
-                    : "text-white hover:bg-blue-500/20"
-                }`}
-              >
-                <Icon className="h-5 w-5" />
-                <span>{link.title}</span>
-              </Link>
+              <li key={link.id}>
+                <Link
+                  href={link.path}
+                  className={`flex items-center gap-3 rounded-lg px-4 py-4 ${
+                    isActive
+                      ? "bg-blue-600 text-white"
+                      : "text-white hover:bg-blue-500/20"
+                  }`}
+                >
+                  <Icon className="h-5 w-5" />
+                  <span>{link.title}</span>
+                </Link>
+              </li>
             );
           })}
         </ul>
