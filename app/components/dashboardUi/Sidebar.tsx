@@ -1,16 +1,40 @@
 "use client";
 
-import Link from "next/link";
-import Logo from "../ui/logo";
+import { useState } from "react";
 import { navLinks } from "../constants/NavLinks";
 import { usePathname } from "next/navigation";
+import { List, Biohazard } from "lucide-react";
+import Link from "next/link";
+import Logo from "../ui/logo";
 
 export default function Sidebar() {
+  const [nav, setNav] = useState(false);
   const pathname = usePathname();
+
+  function handleNav() {
+    setNav(!nav);
+  }
+
   return (
     <aside className="z-10 border-r border-zinc-700/40 bg-[rgb(17,17,19)] p-4 md:p-6">
-      <Logo />
-      <nav className="hidden gap-2 md:flex md:flex-col">
+      <div className="flex items-center justify-between">
+        <Logo />
+        <button
+          type="button"
+          onClick={handleNav}
+          className="md:hidden"
+          aria-expanded={nav}
+          aria-label={nav ? "Close navigation" : "Open navigation"}
+        >
+          {nav ? (
+            <Biohazard className="block md:hidden" />
+          ) : (
+            <List className="block md:hidden" />
+          )}
+        </button>
+      </div>
+
+      <nav className={`${nav ? "flex" : "hidden"} flex-col gap-2 md:flex`}>
         <ul>
           {navLinks.map((link) => {
             const Icon = link.icon;
