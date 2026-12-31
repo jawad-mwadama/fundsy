@@ -12,7 +12,7 @@ export default function Sidebar() {
   const pathname = usePathname();
 
   function handleNav() {
-    setNav(!nav);
+    setNav((curr) => !curr);
   }
 
   return (
@@ -43,6 +43,7 @@ export default function Sidebar() {
               <li key={link.id}>
                 <Link
                   href={link.path}
+                  onClick={() => setNav(false)}
                   className={`flex items-center gap-3 rounded-lg px-4 py-4 ${
                     isActive
                       ? "bg-blue-600 text-white"
