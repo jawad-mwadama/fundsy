@@ -1,4 +1,4 @@
-import AnalyticsView from "@/app/components/dashboardUi/AnalyticsView";
+import AnalyticsView from "@/app/Components/dashboardUi/AnalyticsView";
 
 export default function Page() {
   return (

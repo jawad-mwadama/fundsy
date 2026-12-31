@@ -1,4 +1,4 @@
-import CardView from "@/app/components/dashboardUi/CardView";
+import CardView from "@/app/Components/dashboardUi/CardView";
 
 export default function Page() {
   return (
