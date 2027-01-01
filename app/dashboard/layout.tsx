@@ -1,4 +1,4 @@
-import Sidebar from "@/app/Components/dashboardUi/Sidebar";
+import Sidebar from "@/components/dashboardUi/Sidebar";
 
 export default function DashboardLayout({
   children,

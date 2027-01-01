@@ -1,4 +1,4 @@
-import NotificationsView from "@/app/Components/dashboardUi/NotificationsView";
+import NotificationsView from "@/components/dashboardUi/NotificationsView";
 
 export default function Page() {
   return (

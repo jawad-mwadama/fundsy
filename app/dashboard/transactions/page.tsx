@@ -1,4 +1,4 @@
-import TransactionView from "@/app/Components/dashboardUi/TransactionView";
+import TransactionView from "@/components/dashboardUi/TransactionView";
 
 export default function Page() {
   return (

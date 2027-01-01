@@ -1,4 +1,4 @@
-import HistoryView from "@/app/Components/dashboardUi/HistoryView";
+import HistoryView from "@/components/dashboardUi/HistoryView";
 
 export default function Page() {
   return (

@@ -1,4 +1,4 @@
-import Settingsview from "@/app/Components/dashboardUi/Settingsview";
+import Settingsview from "@/components/dashboardUi/Settingsview";
 
 export default function Page() {
   return (

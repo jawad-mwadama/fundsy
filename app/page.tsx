@@ -1,4 +1,4 @@
-import Hero from "./Components/hero/Hero";
+import Hero from "../components/hero/Hero";
 
 export default function Page() {
   return <Hero />;
