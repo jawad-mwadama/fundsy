@@ -16,7 +16,7 @@ export default function Sidebar() {
   }
 
   return (
-    <aside className="z-10 border-r border-zinc-700/40 bg-[rgb(17,17,19)] p-4 md:p-6">
+    <aside className="sticky top-0 z-10 border-r-0 border-b border-zinc-700/40 bg-[rgb(17,17,19)] p-4 md:h-screen md:overflow-y-auto md:border-r md:border-b-0 md:p-6">
       <div className="flex items-center justify-between">
         <Logo />
         <button
