@@ -46,7 +46,7 @@ export default function DashboardPage() {
         <div>
           <ChartContainer
             config={chartConfig}
-            className="h-90 min-h-120 w-full"
+            className="w-full md:h-90 md:min-h-120"
           >
             <BarChart accessibilityLayer data={chartData}>
               <CartesianGrid vertical={false} />
